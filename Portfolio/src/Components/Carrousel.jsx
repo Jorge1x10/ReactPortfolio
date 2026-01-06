@@ -1,13 +1,12 @@
 import styles from './Carrousel.module.css'
 import {useState, useMemo, useEffect} from 'react';
+import projectsData from '../data/projects.json';
 
 export default function Carrousel(){
     const [projects, setProjects] = useState([])
     const [currentIndex, setCurrentIndex] = useState(0)
-    useEffect(() => {
-        fetch('../src/data/projects.json')
-        .then(r => r.json())
-        .then(setProjects);
+    useEffect(()=> {
+      setProjects(projectsData)
     }, [])
 
   const images = useMemo(() => import.meta.glob('../assets/**/*', { eager: true, query: '?url', import: 'default' }), []);
