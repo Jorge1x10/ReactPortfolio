@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "title" : "Personal Site",
+        "description" : "This personal website serves as my professional portfolio, where I present my background, skills, and selected projects. It was built with a focus on clean design, responsiveness, and usability, allowing visitors to easily navigate through my work and learn about my experience in web development and technology-related fields.",
+        "link": "https://jorgealvaradosite.netlify.app",
+        "image": "PersonalSite.jpg"
+    },
+    {
+        "id": 2,
+        "title" : "TaskApp",
+        "description" : "TaskApp is a web-based task and project management application designed to help users organize their work efficiently. It allows users to create, update, and track tasks, monitor project progress, and manage their activities through a structured workflow. The application follows a clear frontend–backend architecture, using APIs to handle data persistence and ensure scalability and maintainability.",
+        "link": "https://github.com/Jorge1x10/TaskApp",
+        "image": "Taskapp.jpg"
+    },
+    {
+        "id": 3,
+        "title" : "Liceo Jaime Sabines Website",
+        "description" : "The Liceo Jaime Sabines website is an institutional platform developed in collaboration with the school’s team to strengthen its digital presence. My contribution focused on updating content, improving site structure, and providing technical support to ensure the website remains functional, accessible, and aligned with the school’s communication needs.",
+        "link": "https://liceojaimesabines.edu.mx",
+        "image": "SchoolSite.jpg"
+    }
+]

@@ -1,0 +1,88 @@
+.carrousel{
+    display: flex;
+    width: 70%;
+    height: 65%;
+    box-shadow: inset 0px 0px 5px 0px;
+    border-radius: 25px;
+    padding: 1%;
+    flex-direction: row;
+    align-items: center;
+}
+.carrouselItem{
+    display:flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    justify-content: space-around;
+    align-items: center;
+}
+.carrouselItemTitle{
+    display: flex;
+    width: 100%;
+    height: 10%;
+   justify-content: center;
+}
+
+
+.carrouselDesc{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-inline: 5px;
+}
+
+button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color:rgb(155 155 155 / 14%);
+    border: none;
+    border-radius: 50%;
+    height: 40px;
+    width: auto;
+    cursor: pointer;
+}
+button svg{
+    height: 30px;
+    width: 40px;
+}
+.carrouselImg img{
+    max-width: 300px;
+    max-height: 600px;
+    border-radius: 25px;
+}
+
+.carrousel a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--nav);
+    border-radius: 10px;
+    width: 15%;
+}
+
+.dots{
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 12px;
+}
+.dot{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #cfcfcf;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    transition: transform .15s ease, background .15s ease;
+}
+.dot:focus{
+    outline: 2px solid #66aaff;
+    outline-offset: 2px;
+}
+.active{
+    background: #9e9e9e;
+    transform: scale(1.2);
+}

@@ -1,0 +1,27 @@
+.Nav{
+    width: 100%;
+    height: 12vh;
+    background-color: var(--nav);
+    box-shadow: -1px -6px 12px 0px ;
+    padding: 1%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.title{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.infoLink{
+    display: flex;
+    height: 100%;
+    align-items: center;
+}
+
+.infoLink a{
+    font-size: 2em;
+    cursor: pointer;
+}

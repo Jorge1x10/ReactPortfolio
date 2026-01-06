@@ -1,0 +1,46 @@
+*,
+*::before,
+*::after{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+:root{
+    --nav: #C4DFDF; /*Navegation Bar*/
+    --bg: #E3F4F4; /*Background*/
+    --divs: #2C3333; /*fonts*/
+    --cont: #D2E9E9;
+}
+
+h1, h2, h3, p, span, a{
+    font-family: 'Lilex', monospace;
+    font-weight: 400;
+    color: var(--divs);
+    text-decoration: none;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg);
+}
+.Main{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.Banner{
+    display: flex;
+    height: 100%;
+    flex-direction: row;
+    align-items: center;
+    padding-inline: 4%;
+    width: 100%;
+    justify-content: space-between;
+}
+.Footer{
+    height: 10%;
+}
